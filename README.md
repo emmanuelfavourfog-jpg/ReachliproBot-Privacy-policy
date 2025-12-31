@@ -1,0 +1,1 @@
+ReachliproBot respects your privacy. We collect minimal data (Telegram ID, username) to deliver social media growth services, SMS codes, and data subscriptions. Payment info is processed securely. We never share your info with third parties except for payments or legal requirements.
